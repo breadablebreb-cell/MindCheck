@@ -43,7 +43,7 @@ An alert fires only when there is a mood signal (drop or persistently low) **and
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/mindcheck.git
+git clone https://github.com/<breadablebreb-cell>/mindcheck.git
 cd mindcheck
 
 python -m venv .venv
